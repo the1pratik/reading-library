@@ -3986,7 +3986,7 @@
   "added": "2026-11-27",
   "id": "d355072e",
   "cat": "Newsletters",
-  "hero": true
+  "hero": false
  },
  {
   "source": "Newsletter",
@@ -4080,6 +4080,103 @@
   "score": 6,
   "added": "2026-11-27",
   "id": "35b6ae0b",
+  "cat": "Newsletters",
+  "hero": false
+ },
+ {
+  "source": "Newsletter",
+  "title": "Satya Nadella Says Trailing the AI Frontier by 3 to 6 Months Works at 5% to 20% of the Compute",
+  "author": "The AI Corner (Ruben Dominguez)",
+  "url": "https://www.the-ai-corner.com/p/satya-nadella-ai-interview-takeaways",
+  "minutes": 12,
+  "tags": [
+   "ai",
+   "strategy",
+   "microsoft",
+   "models"
+  ],
+  "featured": true,
+  "ideas": [
+   "Microsoft stays 3 to 6 months behind the frontier on purpose: royalty-free access to OpenAI models until 2032 lets it build its own MAI models on 5% to 20% of the compute.",
+   "Nadella says the CoWork team doesn't build the product, it builds the software factory that builds the product, and he expects that layer of indirection in every job.",
+   "He argues betting on token pricing power is betting against GDP: tokens should become a commodity like cloud, with the margin in running them at scale, and Copilot picks the model per task so context stays separate from any one model."
+  ],
+  "q": "Which weekly workflow at Thriving could I turn into a 'factory' that produces the output, instead of doing the output myself?",
+  "score": 8,
+  "added": "2026-11-30",
+  "id": "bc16aaca",
+  "cat": "Newsletters",
+  "hero": true
+ },
+ {
+  "source": "Newsletter",
+  "title": "I Run a Media Company With 13 Bots and Claude. Here's the Org Chart",
+  "author": "The AI Corner (Ruben Dominguez)",
+  "url": "https://www.the-ai-corner.com/p/run-your-company-grok-bot-claude-ai-operating-system",
+  "minutes": 4,
+  "tags": [
+   "ai",
+   "agents",
+   "operations",
+   "bots"
+  ],
+  "ideas": [
+   "An org chart beats a prompt library: it answers who owns a job, what they can touch, whom they hand off to and where they stop.",
+   "Thirteen bots each own one job (newsletter writer, drafts builder, copy checker, covers, infographics, per-platform distribution, sponsor inbox), and only one routine publishes on its own.",
+   "One rule makes it scale: everything new stops at a draft and the founder presses publish, so the bots do the hours and he keeps the decisions (the full build sheet is behind the paywall)."
+  ],
+  "q": "Does each of my bots have an approval boundary that fits in one sentence?",
+  "score": 7,
+  "added": "2026-11-30",
+  "id": "f8b24934",
+  "cat": "Newsletters",
+  "hero": false
+ },
+ {
+  "source": "Newsletter",
+  "title": "Don't Hand Airlines To Conglomerates",
+  "author": "The Core (Govindraj Ethiraj)",
+  "url": "https://www.thecoredaily.in/p/don-t-hand-airlines-to-conglomerates",
+  "minutes": 7,
+  "tags": [
+   "india",
+   "aviation",
+   "business",
+   "policy"
+  ],
+  "ideas": [
+   "A year after IndiGo cancelled about 2,500 flights and stranded over 300,000 passengers in December 2025, India's market is still a near duopoly: IndiGo about 66%, Air India about 27%.",
+   "The government is reportedly nudging conglomerates like Adani into aviation, but of nearly 30 Indian airlines since the 1990s, business-house ventures like Modiluft and NEPC all failed.",
+   "The winners pair domain founders with patient capital: IndiGo (Bhatia with ex-US Airways CEO Gangwal), Akasa (Vinay Dube with Jhunjhunwala's money), Fly91; Tata is the exception with a century of aviation heritage."
+  ],
+  "q": "Where else does deep domain expertise beat a bigger balance sheet?",
+  "score": 7,
+  "added": "2026-11-30",
+  "id": "b86a8fa4",
+  "cat": "Newsletters",
+  "hero": false
+ },
+ {
+  "source": "Newsletter",
+  "title": "I let Claude fix my slow computer",
+  "author": "GrowthX Build with AI",
+  "url": "https://buildwithai.to/p/i-let-claude-fix-my-slow-computer",
+  "minutes": 12,
+  "tags": [
+   "claude",
+   "mac",
+   "productivity",
+   "tools"
+  ],
+  "ideas": [
+   "The writer ran a free seven-prompt guide in Claude Code on an 8 GB MacBook Air and checked every answer against Activity Monitor.",
+   "Read the Memory Pressure colour first and swap size second: 3.4 GB of swap still showed Normal, while 2.57 GB later showed amber.",
+   "Run Claude Code in manual mode so every command shows before it runs, approve only read-only commands, and ask Claude to explain anything unclear; its verdict here was memory, not CPU, storage or heat."
+  ],
+  "q": "Which of my Macs is under memory pressure when renders and bots run at once?",
+  "score": 6,
+  "added": "2026-11-30",
+  "id": "1938f2b9",
   "cat": "Newsletters",
   "hero": false
  }

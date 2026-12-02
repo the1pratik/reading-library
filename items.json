@@ -3504,7 +3504,7 @@
   "added": "2026-11-18",
   "id": "75c9a901",
   "cat": "Newsletters",
-  "hero": true
+  "hero": false
  },
  {
   "source": "Newsletter",
@@ -4177,6 +4177,103 @@
   "score": 6,
   "added": "2026-11-30",
   "id": "1938f2b9",
+  "cat": "Newsletters",
+  "hero": false
+ },
+ {
+  "source": "Newsletter",
+  "title": "Be brief. Be brilliant. Be gone.",
+  "author": "Yue Zhao (Lenny's Newsletter)",
+  "url": "https://lenny.substack.com/p/be-brief-be-brilliant-be-gone",
+  "minutes": 15,
+  "tags": [
+   "communication",
+   "writing",
+   "leadership",
+   "career"
+  ],
+  "featured": true,
+  "ideas": [
+   "Executives have short attention spans: open an ask with why the outcome matters to them, and move the backstory and details to after they are invested.",
+   "Example rewrite: a long chronological ask about a payments bug became three lines leading with '$10M in revenue per quarter', '80% done', and 'borrow Jon for three weeks'.",
+   "To be brilliant, widen the scope: executives weigh tradeoffs across functions, longer time horizons, big customers and public markets, so do that broader thinking for them. The post applies this to asks, on-the-spot answers and updates, plus three AI prompts."
+  ],
+  "q": "How would my next pitch to an agency or content app read if the first line was only about what they gain?",
+  "score": 8,
+  "added": "2026-12-02",
+  "id": "26930a61",
+  "cat": "Stories",
+  "hero": true
+ },
+ {
+  "source": "Newsletter",
+  "title": "How do you know what to ask AI",
+  "author": "Ben's Bites",
+  "url": "https://bensbites.substack.com/p/how-do-you-know-what-to-ask-ai",
+  "minutes": 7,
+  "tags": [
+   "ai",
+   "adoption",
+   "behaviour",
+   "work"
+  ],
+  "ideas": [
+   "We learned to Google by asking lots of dumb questions, and autocomplete (2008) helped by showing other people's; the habit took about ten years to stick.",
+   "Public prompting spreads skill: Midjourney started in a public Discord, and Shopify's River assistant only answers in open channels, including the CEO's own #tobi_river.",
+   "Studies find people who admit using AI get rated lazier, so over half of workers hide it; but where managers back AI, a Danish survey found two in three use it daily."
+  ],
+  "q": "Where could my team see each other's prompts instead of using AI in private?",
+  "score": 7,
+  "added": "2026-12-02",
+  "id": "09649c0f",
+  "cat": "Newsletters",
+  "hero": false
+ },
+ {
+  "source": "Newsletter",
+  "title": "Rural India Trades Up, Despite Income Stress",
+  "author": "Katya Naidu (The Core)",
+  "url": "https://www.thecoredaily.in/p/rural-india-trades-up-despite-income-stress",
+  "minutes": 9,
+  "tags": [
+   "india",
+   "consumer",
+   "fmcg",
+   "economy"
+  ],
+  "ideas": [
+   "Rural FMCG sales have recently outpaced urban, mostly because existing buyers switch from local brands to national ones like Oreo, Dove and Nescafe, not because of new buyers.",
+   "Underneath, real rural wage growth has slowed, kharif sowing is down about 18% and rabi about 11%, and retail inflation hit a two-year high of 6.09% in October.",
+   "Distributors say this Diwali value targets were met but volumes were down about 25%, so premiumisation may hit a ceiling."
+  ],
+  "q": "How long can a market grow on price and mix while volumes fall?",
+  "score": 7,
+  "added": "2026-12-02",
+  "id": "b09f6e6c",
+  "cat": "Newsletters",
+  "hero": false
+ },
+ {
+  "source": "Newsletter",
+  "title": "Mumbai Airport's Slot Row Escalates",
+  "author": "Zinal Dedhia (The Core)",
+  "url": "https://www.thecoredaily.in/p/mumbai-airport-s-slot-row-escalates",
+  "minutes": 7,
+  "tags": [
+   "india",
+   "aviation",
+   "infrastructure",
+   "power"
+  ],
+  "ideas": [
+   "12 international airlines, mostly from West Asia, were denied historical Mumbai slots for Summer 2027 and told to move about 16 daily departures to Navi Mumbai or suspend them.",
+   "Operator MIAL is cutting about five million passengers of capacity to rebuild Terminal 1; IATA says confirmed slots were taken back and wants the ministry to step in.",
+   "Cargo feels it too: Navi Mumbai has handling and staffing gaps, and one importer struggled to locate a $15 to 20 million consignment there."
+  ],
+  "q": "Who really decides who flies from a city when one operator runs both airports?",
+  "score": 6,
+  "added": "2026-12-02",
+  "id": "5a3bcce0",
   "cat": "Newsletters",
   "hero": false
  }

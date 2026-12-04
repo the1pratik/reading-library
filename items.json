@@ -3625,7 +3625,7 @@
   "added": "2026-11-20",
   "id": "ff4ac0fc",
   "cat": "Newsletters",
-  "hero": true
+  "hero": false
  },
  {
   "source": "Newsletter",
@@ -4274,6 +4274,126 @@
   "score": 6,
   "added": "2026-12-02",
   "id": "5a3bcce0",
+  "cat": "Newsletters",
+  "hero": false
+ },
+ {
+  "source": "Newsletter",
+  "title": "Michael Lewis: How to Find the Story Only You Can Tell",
+  "author": "David Perell (How I Write)",
+  "url": "https://howiwrite.substack.com/p/michael-lewis-how-to-find-the-story",
+  "minutes": 36,
+  "tags": [
+   "writing",
+   "storytelling",
+   "interviews"
+  ],
+  "featured": true,
+  "ideas": [
+   "Lewis never hunts for characters. He starts with a question (why are the Oakland A's winning?) and looks for people who can answer it; they become characters through the conversation.",
+   "The people who work on the page are the ones who teach him something and never think of themselves as characters. Find their motive and you have the character.",
+   "He won't start a book until he knows where it ends, sometimes down to the last sentence. Structure is the frame that gives the reader a return on their time."
+  ],
+  "q": "What question am I trying to answer that would lead me to the right people to talk to?",
+  "score": 9,
+  "added": "2026-12-04",
+  "id": "ee0c4675",
+  "cat": "Stories",
+  "hero": true
+ },
+ {
+  "source": "Newsletter",
+  "title": "Inside the $5 Trillion AI Roll-Up Boom: Hype vs. Reality",
+  "author": "The AI Corner",
+  "url": "https://www.the-ai-corner.com/p/ai-roll-ups-5-trillion-receipts",
+  "minutes": 11,
+  "tags": [
+   "ai",
+   "private-equity",
+   "services",
+   "business"
+  ],
+  "ideas": [
+   "The viral '$5 trillion' figure comes from a McKinsey report on about 1 million of 6 million US small businesses changing owners by 2035, and it assumes they find buyers. In 2022, 92% of exits were closures.",
+   "The bet has two halves: AI agents lift margins on the same fees, and the combined firm sells at a higher multiple (small CPA practices go for about 2x earnings, PE pays 5x to 15x for larger ones).",
+   "The viral Larson Gross '7,000 returns' stat was actually spread across several firms in an OpenAI pilot, and the 5-10% starting margin claim has no industry benchmark behind it."
+  ],
+  "q": "How much of an AI roll-up's return is AI, and how much is just the old multiple arbitrage?",
+  "score": 8,
+  "added": "2026-12-04",
+  "id": "809b727c",
+  "cat": "Newsletters",
+  "hero": false
+ },
+ {
+  "source": "Newsletter",
+  "title": "Why We Invested in Perit: $2.1M to $11M in Three Months",
+  "author": "The AI Corner",
+  "url": "https://www.the-ai-corner.com/p/why-we-invested-in-perit-yc-f26-expert-ai-training-data",
+  "minutes": 10,
+  "tags": [
+   "ai",
+   "training-data",
+   "startups",
+   "yc"
+  ],
+  "ideas": [
+   "Perit pays working professionals (contact-center QA leads, claims handlers, ward clerks) to record, label and grade the voice, video and code data frontier models still get wrong.",
+   "It joined YC with $2.1M in cumulative revenue and passed $11M three months later, profitable before raising venture money, starting from a 100-hour pilot.",
+   "Why now: Epoch AI estimates about 300 trillion tokens of usable public text, likely used up between 2026 and 2032, so the next data sits in experts' heads. The author's fund is an investor."
+  ],
+  "q": "Which expert knowledge inside Thriving or Tenbo would AI labs pay for?",
+  "score": 7,
+  "added": "2026-12-04",
+  "id": "bce670d0",
+  "cat": "Newsletters",
+  "hero": false
+ },
+ {
+  "source": "Newsletter",
+  "title": "Something appears to be rotten in the state of Nvidia",
+  "author": "Gary Marcus (Marcus on AI)",
+  "url": "https://garymarcus.substack.com/p/something-appears-to-be-rotten-in",
+  "minutes": 4,
+  "tags": [
+   "nvidia",
+   "ai",
+   "governance",
+   "power"
+  ],
+  "ideas": [
+   "Marcus gets 'Enron vibes' after Jensen Huang's 11 hours of closed-door House testimony, which he describes as a failing memory and 'willful blindness'.",
+   "Red flags he lists: a WSJ report that Huang regularly deletes texts, vendor financing, and the 10-Q still not filed more than two weeks after the Nov 17 earnings.",
+   "He ties it to Commerce Secretary Lutnick, a Huang friend, reportedly planning to skip testimony over chips reaching China. This is a skeptic's opinion piece."
+  ],
+  "q": "Who checks a $4T company when its CEO and its regulator are friends?",
+  "score": 7,
+  "added": "2026-12-04",
+  "id": "86fbef12",
+  "cat": "Newsletters",
+  "hero": false
+ },
+ {
+  "source": "Newsletter",
+  "title": "First-Time Buyers Drive Used Car Boom",
+  "author": "Shubhangi Bhatia (The Core)",
+  "url": "https://www.thecoredaily.in/p/first-time-buyers-drive-used-car-boom",
+  "minutes": 9,
+  "tags": [
+   "india",
+   "consumer",
+   "autos",
+   "credit"
+  ],
+  "ideas": [
+   "India's used car market is set to cross 7 million units in FY27, led by first-time buyers moving up from two-wheelers and people in smaller towns.",
+   "Credit is the big push: about 20% of used car purchases were financed five years ago, roughly 30% now and 55% at Cars24, whose CFO says car-affordable households went from about 5% to 15-17%.",
+   "Cars two to four years old are the sweet spot, and since used trends lag new ones by about three years, SUVs should overtake hatchbacks soon. Trust is still the big hurdle."
+  ],
+  "q": "What does a market look like when financing, not income, decides who becomes a buyer?",
+  "score": 6,
+  "added": "2026-12-04",
+  "id": "389a6eb8",
   "cat": "Newsletters",
   "hero": false
  }

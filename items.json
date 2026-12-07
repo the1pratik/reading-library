@@ -3745,7 +3745,7 @@
   "added": "2026-11-23",
   "id": "cd2d61ae",
   "cat": "Newsletters",
-  "hero": true
+  "hero": false
  },
  {
   "source": "Newsletter",
@@ -4394,6 +4394,103 @@
   "score": 6,
   "added": "2026-12-04",
   "id": "389a6eb8",
+  "cat": "Newsletters",
+  "hero": false
+ },
+ {
+  "source": "Newsletter",
+  "title": "The Art of Asking Questions",
+  "author": "Sublime",
+  "url": "https://sublimeinternet.substack.com/p/the-art-of-asking-questions",
+  "minutes": 20,
+  "tags": [
+   "questions",
+   "curiosity",
+   "storytelling",
+   "conversation"
+  ],
+  "featured": true,
+  "cat": "Stories",
+  "ideas": [
+   "In 1990 Vietnam, the Sternins skipped 'why are kids malnourished?' and asked whether any very poor families had well-fed kids. Those mothers added paddy shrimp, crabs and greens, and malnutrition in the pilot villages fell 85% in two years.",
+   "Edwin Land's three-year-old asked why she couldn't see her photo right away. He didn't explain it to her; he asked 'why not?' and built the Polaroid. Expertise tends to close the questions a beginner still asks.",
+   "Audacious questions have to be earned. Terry Gross read Sendak's book closely before asking about his parents, and FBI negotiator Gary Noesner 'patiently earned the right to ask more poignant questions'. 'What can I do?' often hands a grieving person more work."
+  ],
+  "q": "Which question about my own work have I stopped asking because I think I know the answer?",
+  "score": 9,
+  "added": "2026-12-07",
+  "id": "5924cd02",
+  "hero": true
+ },
+ {
+  "source": "Newsletter",
+  "title": "Charts of the Week: Situation Monitoring Is So Back",
+  "author": "a16z",
+  "url": "https://www.a16z.news/p/charts-of-the-week-situation-monitoring",
+  "minutes": 11,
+  "tags": [
+   "x",
+   "social-media",
+   "data-centers",
+   "agentic-commerce"
+  ],
+  "ideas": [
+   "Per SensorTower, time spent per user on X is up about 40% since January, and X is the only big social app growing time spent, in the US and abroad. Reddit fell about 10%.",
+   "'Election' showed up in about 13% of earnings calls, the most for any midterm since at least 2010, and about 45% of that talk was about data centers and power. Goldman still sees data center capacity nearly doubling by end of 2028.",
+   "Stripe Link data: on Black Friday, agentic spend nearly doubled week over week, and a third of agent shoppers were making their first agent purchase. Retail was a bit over half of agentic commerce."
+  ],
+  "q": "If attention is shifting back to X, should Almanac clips be cut for X as well as Reels?",
+  "score": 7,
+  "added": "2026-12-07",
+  "id": "40fa02bc",
+  "cat": "Newsletters",
+  "hero": false
+ },
+ {
+  "source": "Newsletter",
+  "title": "Why Deep Pockets Cannot Guarantee An Airline's Survival",
+  "author": "Govindraj Ethiraj (The Core)",
+  "url": "https://www.thecoredaily.in/p/deep-pockets-can-t-save-airlines",
+  "minutes": 8,
+  "tags": [
+   "india",
+   "aviation",
+   "conglomerates",
+   "business"
+  ],
+  "ideas": [
+   "About 30 private carriers have launched in India since the 1990s and nearly 25 of all Indian airlines have shut or changed hands. Conglomerate-backed ones did no better than independents.",
+   "SpiceJet, born from ModiLuft and rescued many times, suspended flights this week. A rich parent mostly lets good money chase bad and delays fleet and route cuts.",
+   "Kingfisher's fall took down Mallya's UB Group brand with it, while lean startups like Akasa and FLY91 are holding up. After a round or two, unit economics have to carry the airline."
+  ],
+  "q": "Where am I using backing from one business to keep a weak one alive?",
+  "score": 6,
+  "added": "2026-12-07",
+  "id": "7ab89bcd",
+  "cat": "Newsletters",
+  "hero": false
+ },
+ {
+  "source": "Newsletter",
+  "title": "How Rudolph Became a Christmas TV Classic",
+  "author": "This Day In History",
+  "url": "https://historytruth.substack.com/p/how-rudolph-became-a-christmas-tv",
+  "minutes": 4,
+  "tags": [
+   "history",
+   "animation",
+   "storytelling",
+   "tv"
+  ],
+  "ideas": [
+   "Rudolph started as a 1939 Montgomery Ward store giveaway. The 1964 Rankin/Bass stop-motion special, with 6-inch puppets filmed frame by frame in Tokyo, is now the longest-running Christmas special on US TV.",
+   "Writer Romeo Muller built the world around him: Hermey the elf who wants to be a dentist, Yukon Cornelius, and the Island of Misfit Toys.",
+   "The first airing never went back for the Misfit Toys. Viewers wrote in, so in 1965 the producers added the scene where Santa picks them up, and it has stayed ever since."
+  ],
+  "q": "What loose end in a story would make an audience write in?",
+  "score": 6,
+  "added": "2026-12-07",
+  "id": "759dce61",
   "cat": "Newsletters",
   "hero": false
  }

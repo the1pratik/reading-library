@@ -3865,7 +3865,7 @@
   "added": "2026-11-25",
   "id": "622fefc6",
   "cat": "Newsletters",
-  "hero": true
+  "hero": false
  },
  {
   "source": "Newsletter",
@@ -4491,6 +4491,127 @@
   "score": 6,
   "added": "2026-12-07",
   "id": "759dce61",
+  "cat": "Newsletters",
+  "hero": false
+ },
+ {
+  "source": "Newsletter",
+  "title": "The management training you never got",
+  "author": "Johnathan and Melissa Nightingale (Lenny's Newsletter)",
+  "url": "https://www.lennysnewsletter.com/p/the-management-training-you-never",
+  "minutes": 13,
+  "tags": [
+   "management",
+   "leadership",
+   "teams",
+   "career"
+  ],
+  "featured": true,
+  "ideas": [
+   "Lenny's surveys found managers are the biggest lever for employee happiness, yet fewer than a third of people rate their manager as highly effective and almost half call theirs ineffective. Most were never trained.",
+   "The Management Prism is nine yes/no sentences: describe the job, run 1:1s that work, give feedback people can apply, run good meetings, set and hit goals, hire, handle pay, handle performance problems, and lead in hard moments.",
+   "No partial credit: if it isn't a clear yes, it's a no. Most groups average 2 or 3 out of 9, and each no points to a skill to practise."
+  ],
+  "q": "How many of the nine can I honestly say yes to for my own team?",
+  "score": 9,
+  "added": "2026-12-09",
+  "id": "6c24fbb8",
+  "cat": "Newsletters",
+  "hero": true
+ },
+ {
+  "source": "Newsletter",
+  "title": "The Innovator's DiLLMa",
+  "author": "Alex Danco (a16z)",
+  "url": "https://www.a16z.news/p/the-innovators-dillma",
+  "minutes": 13,
+  "tags": [
+   "strategy",
+   "ai",
+   "disruption",
+   "books"
+  ],
+  "ideas": [
+   "Disruption Theory is really about cost structures: incumbents overserve customers over time, so a cheaper 'good enough' entrant can take the low end that incumbents don't want.",
+   "LLMs cut both ways. Tailor-made software skips the costly judgement of serving many users, which is low-end disruptive, but LLMs also tend to overthink and overserve, which makes them disruptable.",
+   "Canon's small copiers couldn't collate or enlarge, yet they were so much simpler that offices kept one around the corner for easy jobs while Xerox chased its high-volume customers."
+  ],
+  "q": "Where am I overserving clients with things they pay for but never use?",
+  "score": 8,
+  "added": "2026-12-09",
+  "id": "8288daa8",
+  "cat": "Newsletters",
+  "hero": false
+ },
+ {
+  "source": "Newsletter",
+  "title": "Noah Shinn Says His AI Assistant Gets 10x Cheaper Every 3 Months. Here Are the 10 Lessons Behind Instinct.",
+  "author": "Ruben Dominguez (The AI Corner)",
+  "url": "https://www.the-ai-corner.com/p/instinct-personal-ai-assistant-noah-shinn",
+  "minutes": 14,
+  "tags": [
+   "ai",
+   "startups",
+   "product",
+   "founders"
+  ],
+  "ideas": [
+   "Instinct is a personal assistant you reach by iMessage, WhatsApp or email, with no app to learn. It raised $1B at a $10B valuation about a month after a $2.5B round, and Noah says they've spent nothing on marketing.",
+   "Product feel comes before capability: put the key info at the start of each sentence, send anything you need to copy as its own message, and keep the product predictable so it doesn't overwhelm people.",
+   "Noah says the ad model fails a personal assistant, and he bets that caring more beats a giant's distribution, like Spotify against Apple Music. All numbers are his own and unaudited."
+  ],
+  "q": "What one detail of what I ship feels off and should be fixed before the next feature?",
+  "score": 8,
+  "added": "2026-12-09",
+  "id": "f3008f3c",
+  "cat": "Newsletters",
+  "hero": false
+ },
+ {
+  "source": "Newsletter",
+  "title": "The Venture Barbell is a Founder Preference",
+  "author": "David George (a16z)",
+  "url": "https://www.a16z.news/p/the-venture-barbell-is-a-founder",
+  "minutes": 7,
+  "tags": [
+   "venture",
+   "fundraising",
+   "startups",
+   "finance"
+  ],
+  "ideas": [
+   "More money going into venture is overdetermined: software became whole industries, AI lets capital deploy faster, and companies stay private longer.",
+   "Capital is a commodity, so VCs compete on the complements: media, hiring, networks and portfolio services that help founders win.",
+   "He argues megafunds grew because founders prefer what venture has become, unlike PE or hedge funds, where more AUM just changes a zero-sum game. It's an a16z view of its own model."
+  ],
+  "q": "If money is a commodity, what complement do I offer clients that a cheaper studio can't?",
+  "score": 6,
+  "added": "2026-12-09",
+  "id": "134e1528",
+  "cat": "Newsletters",
+  "hero": false
+ },
+ {
+  "source": "Newsletter",
+  "title": "Can India's Hotel Industry Beat The Slowdown?",
+  "author": "Katya Naidu (The Core)",
+  "url": "https://www.thecoredaily.in/p/can-india-s-hotel-industry-beat-the-slowdown",
+  "minutes": 9,
+  "tags": [
+   "india",
+   "hospitality",
+   "travel",
+   "business"
+  ],
+  "ideas": [
+   "After double-digit post-Covid growth, ICRA expects India's hotel revenues to grow 7-9% in FY27 as domestic air traffic, corporate travel and international arrivals soften.",
+   "MICE, weddings and domestic leisure are the buffer. Corporate MICE is projected to grow from Rs 70,000 crore in FY26 to Rs 1.2 lakh crore by FY31.",
+   "About 154,000 rooms across 1,165 projects are in the pipeline, and Tier-II and III cities took 71% of openings in H1 2026, so the fight is shifting to pricing power and margins."
+  ],
+  "q": "When growth slows, am I still adding capacity instead of making what I have pay?",
+  "score": 6,
+  "added": "2026-12-09",
+  "id": "4fb3cd43",
   "cat": "Newsletters",
   "hero": false
  }

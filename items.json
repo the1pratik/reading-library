@@ -4106,7 +4106,7 @@
   "added": "2026-11-30",
   "id": "bc16aaca",
   "cat": "Newsletters",
-  "hero": true
+  "hero": false
  },
  {
   "source": "Newsletter",
@@ -4612,6 +4612,122 @@
   "score": 6,
   "added": "2026-12-09",
   "id": "4fb3cd43",
+  "cat": "Newsletters",
+  "hero": false
+ },
+ {
+  "source": "Newsletter",
+  "title": "Whose Revenue Is It? Tokens, Credits and Revenue Recognition in the Age of AI",
+  "author": "a16z",
+  "url": "https://www.a16z.news/p/whose-revenue-is-it-tokens-credits",
+  "minutes": 11,
+  "tags": [
+   "finance",
+   "ai",
+   "startups",
+   "metrics"
+  ],
+  "featured": true,
+  "ideas": [
+   "Two AI companies with the same customers and cash can report revenue that differs 2x, 3x or even 10x, depending on whether they book gross or net. That can be the gap between $10M and $100M of revenue.",
+   "The test (ASC 606) is whether you control the service before it reaches the customer. A real estate agent books the commission, not the house price; reselling a model's tokens can be the same.",
+   "Most 'gross vs net' problems are really 'who is my customer' problems: a cloud marketplace sale is full price, but a reseller who sets its own price is your customer. ARR should follow the same logic as GAAP revenue."
+  ],
+  "q": "For each deal I'm in, who is the customer, and would my revenue number survive an auditor asking gross or net?",
+  "score": 9,
+  "added": "2026-12-11",
+  "id": "f1a6a1de",
+  "cat": "Newsletters",
+  "hero": true
+ },
+ {
+  "source": "Newsletter",
+  "title": "The AI encryption scare, explained with a minimum of math and jargon",
+  "author": "Understanding AI",
+  "url": "https://www.understandingai.org/p/the-ai-encryption-scare-explained",
+  "minutes": 13,
+  "tags": [
+   "ai",
+   "security",
+   "explainer"
+  ],
+  "ideas": [
+   "Anthropic published an attack on ML-KEM that needs more compute than exists in the universe, but then the NSA urged a faster move to post-quantum crypto and Cloudflare's CEO said 'it's a big deal'.",
+   "The New York Times reported OpenAI and Anthropic each found an attack on elliptic curve cryptography; one guess is it cuts the cost of cracking a message from over a quintillion dollars to tens of millions.",
+   "Public-key crypto works like a drop box: anyone can encrypt, only the private key holder can open it. It rests on math problems people suspect, but can't prove, are hard to reverse, which is why stronger AI worries experts."
+  ],
+  "q": "What would an 'AI broke encryption' story look like explained simply for an Almanac audience?",
+  "score": 8,
+  "added": "2026-12-11",
+  "id": "1d5bcdda",
+  "cat": "Newsletters",
+  "hero": false
+ },
+ {
+  "source": "Newsletter",
+  "title": "One of My Portfolio Companies Is Making 5 Hires a Week With an AI Recruiter. Here's the Playbook.",
+  "author": "The AI Corner",
+  "url": "https://www.the-ai-corner.com/p/ai-recruiter-hiring-playbook-founders",
+  "minutes": 12,
+  "tags": [
+   "hiring",
+   "ai-agents",
+   "startups"
+  ],
+  "ideas": [
+   "throxy went from 6 to 170 people in a year, making 5 hires a week with Metaview's AI recruiter fillmore; its talent manager now runs 80 to 100 interviews a week because sourcing is handled.",
+   "20.1% of founders sourced candidates on a weekend vs 5.6% of in-house recruiters, and 30% of fillmore users are founders. 'The best founders never stop hiring, but they should stop sourcing.'",
+   "Hand off steps 2 to 5 (market map, research, outreach, scheduling) and keep the interviews and offer for yourself. Note: the author is an investor and the piece reads close to a Metaview promo."
+  ],
+  "q": "Which parts of hiring for my studios am I still doing by hand that an agent could source?",
+  "score": 7,
+  "added": "2026-12-11",
+  "id": "fe94d431",
+  "cat": "Newsletters",
+  "hero": false
+ },
+ {
+  "source": "Newsletter",
+  "title": "Why India Is Buying Europe's Clean Energy Know-How",
+  "author": "The Core",
+  "url": "https://www.thecoredaily.in/p/why-india-is-buying-europe-s-clean-energy-know-how",
+  "minutes": 8,
+  "tags": [
+   "india",
+   "energy",
+   "business"
+  ],
+  "ideas": [
+   "Indian clean energy firms used to buy whole European companies, debt and all. Now they buy expertise: Exovolt took a majority of Austria's my-PV, Premier Energies 10% of Germany's RCT Space.",
+   "my-PV turns spare rooftop solar into hot water (storage without a battery) and has 250,000+ systems and a 15-year installer network; RCT makes radiation-hardened satellite solar cells.",
+   "The open question is whether the know-how ever reaches India: my-PV stays in Austria, and Premier plans an Indian research centre on RCT's patents with only a minority stake."
+  ],
+  "q": "Is buying know-how abroad faster than building it at home, and who actually keeps it?",
+  "score": 7,
+  "added": "2026-12-11",
+  "id": "f7b7005e",
+  "cat": "Newsletters",
+  "hero": false
+ },
+ {
+  "source": "Newsletter",
+  "title": "Martin Luther King Jr.'s Night in Oslo",
+  "author": "This Day In History",
+  "url": "https://historytruth.substack.com/p/martin-luther-king-jrs-night-in-oslo",
+  "minutes": 5,
+  "tags": [
+   "history",
+   "stories"
+  ],
+  "ideas": [
+   "On 10 Dec 1964 King, 35, became the youngest Nobel Peace Prize winner; eight weeks earlier he'd been resting, exhausted, in an Atlanta hospital when Coretta called with the news.",
+   "He gave away the whole ~$54,000 prize to the movement, and within weeks launched the Selma voting rights campaign.",
+   "While Norway treated him like a head of state, J. Edgar Hoover was calling him 'the most notorious liar in the country'."
+  ],
+  "q": "What does a story look like when the hero's biggest moment and worst attack happen in the same weeks?",
+  "score": 7,
+  "added": "2026-12-11",
+  "id": "f94c6bbb",
   "cat": "Newsletters",
   "hero": false
  }

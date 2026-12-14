@@ -4203,7 +4203,7 @@
   "added": "2026-12-02",
   "id": "26930a61",
   "cat": "Stories",
-  "hero": true
+  "hero": false
  },
  {
   "source": "Newsletter",
@@ -4728,6 +4728,122 @@
   "score": 7,
   "added": "2026-12-11",
   "id": "f94c6bbb",
+  "cat": "Newsletters",
+  "hero": false
+ },
+ {
+  "source": "Newsletter",
+  "title": "Charts of the Week: Agents Take Cache",
+  "author": "a16z (Moses Sternstein)",
+  "url": "https://www.a16z.news/p/charts-of-the-week-agents-take-cache",
+  "minutes": 13,
+  "tags": [
+   "ai-agents",
+   "ai-economics",
+   "data"
+  ],
+  "featured": true,
+  "ideas": [
+   "Per OpenRouter, agent API keys now burn about 10x the weekly tokens of humans and make up just under 80% of all tokens, but only 21% of generations and about half of spend.",
+   "Agents live on cache: about 93% of agent input tokens are read from cache vs about 28% for humans, which is a big part of why agent token prices fell almost 90% this year vs about 50% for humans.",
+   "Falling token prices look gloomy for model makers, but the author reads it as Jevons Paradox: cheaper tokens made agents affordable, which pushes total demand way up."
+  ],
+  "q": "How much of my own bots' cost is fresh context that could be cached instead?",
+  "score": 8,
+  "added": "2026-12-14",
+  "id": "87aa54e5",
+  "cat": "Newsletters",
+  "hero": true
+ },
+ {
+  "source": "Newsletter",
+  "title": "I'm 30. If you feel lost in your 20s, read this.",
+  "author": "Dan Koe",
+  "url": "https://letters.thedankoe.com/p/im-30-if-you-feel-lost-in-your-20s",
+  "minutes": 16,
+  "tags": [
+   "career",
+   "self-growth",
+   "building"
+  ],
+  "ideas": [
+   "There is no safe skill to learn. Pick something to build first, then learn only what the build needs, like learning a song instead of all of music theory.",
+   "James Marcia's four identity states: diffusion (no exploring, no commitment), foreclosure (committed to a handed-down path), moratorium (exploring forever, tutorial hell) and achievement (explored, then committed). Building your own thing does both at once.",
+   "Using Csikszentmihalyi's flow research: a mind with no self-set goal drifts to worry. Too hard a goal brings anxiety, too easy brings boredom, and your own project keeps you in the middle."
+  ],
+  "q": "Which of my side projects am I stuck exploring instead of committing to?",
+  "score": 8,
+  "added": "2026-12-14",
+  "id": "490f27be",
+  "cat": "Newsletters",
+  "hero": false
+ },
+ {
+  "source": "Newsletter",
+  "title": "CONSTELLATE MODE",
+  "author": "Sublime",
+  "url": "https://sublimeinternet.substack.com/p/constellate-mode",
+  "minutes": 14,
+  "tags": [
+   "career",
+   "creativity",
+   "taste"
+  ],
+  "ideas": [
+   "Brie Wolfson (Stripe Press, Colossus, the Cursor profile) and Tammy Winter (Stripe Press editor) built careers by following many curiosities instead of one north star, like spotting a faint star from the corner of your eye.",
+   "Their trade-off is slow, high-craft work: Stripe Press has held back a book over a cover that wasn't right, and that craft became its growth engine.",
+   "Sari Azout left a growth retreat told to narrow her niche and automate outreach, and felt worse; the piece argues taste and a 'third position' outside the obvious fights is what firms now hire for."
+  ],
+  "q": "Where am I trading craft for reach in my studios, and is it worth it?",
+  "score": 8,
+  "added": "2026-12-14",
+  "id": "efde7846",
+  "cat": "Newsletters",
+  "hero": false
+ },
+ {
+  "source": "Newsletter",
+  "title": "AI debates debunked",
+  "author": "Ben's Bites (Ben Tossell)",
+  "url": "https://www.bensbites.com/p/ai-debates-debunked",
+  "minutes": 7,
+  "tags": [
+   "ai",
+   "explainers",
+   "myths"
+  ],
+  "ideas": [
+   "A typical prompt uses about a sesame seed of water; counting the power plant too, one toilet flush is about 5,500 prompts, so the water worry is really an electricity question.",
+   "In the county with the most data centres, they pay 39% of county spending and the home tax rate fell by nearly a third in ten years, though east coast power bills did rise.",
+   "In a study of about 1,000 maths students, kids who used AI for answers scored worse and didn't notice, while a hints-only AI caused no drop. Copying is the problem, not AI."
+  ],
+  "q": "Which of these myth busters would make a good simple Almanac explainer?",
+  "score": 7,
+  "added": "2026-12-14",
+  "id": "c2acd08b",
+  "cat": "Newsletters",
+  "hero": false
+ },
+ {
+  "source": "Newsletter",
+  "title": "I Edit Unlimited Videos With AI for Free. Here's My Exact Setup",
+  "author": "Sabrina Ramonov",
+  "url": "https://www.sabrina.dev/p/i-edit-unlimited-videos-with-ai-for",
+  "minutes": 10,
+  "tags": [
+   "video",
+   "claude-code",
+   "content"
+  ],
+  "ideas": [
+   "She edits videos entirely in Claude Code with the free, open source ContentSkills: storyboard first, one picture per scene, then the video, then plain-English fixes in a synced editor.",
+   "It handles faceless videos with a free AI voice, cutting your own phone footage into shorts, theme swaps, Pixabay music and voiceovers; a 3-hour livestream used about 3% of her weekly limit.",
+   "Posting and DM automations go through her paid tool Blotato, so the last step is a plug for her own product."
+  ],
+  "q": "Could this storyboard-first flow speed up reels for my Instagram pages?",
+  "score": 7,
+  "added": "2026-12-14",
+  "id": "191f31e3",
   "cat": "Newsletters",
   "hero": false
  }

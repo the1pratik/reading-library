@@ -4420,7 +4420,7 @@
   "score": 9,
   "added": "2026-12-07",
   "id": "5924cd02",
-  "hero": true
+  "hero": false
  },
  {
   "source": "Newsletter",
@@ -4960,6 +4960,122 @@
   "score": 6,
   "added": "2026-12-16",
   "id": "edf0c7da",
+  "cat": "Newsletters",
+  "hero": false
+ },
+ {
+  "source": "X",
+  "title": "Superintelligence is Arriving",
+  "author": "Alexandr Wang (Meta Chief AI Officer)",
+  "url": "https://x.com/alexandr_wang/status/2124636606959345776",
+  "minutes": 4,
+  "tags": [
+   "ai",
+   "superintelligence",
+   "strategy"
+  ],
+  "ideas": [
+   "He compares the AI-assisted proof of the Riemann Hypothesis to o3 acing the AIME in Dec 2024: raw intelligence is no longer the bottleneck across most fields.",
+   "What remains between models and superhuman results in coding, science, biology, economics and AI research itself is domain know-how, plumbing and experimentation loops, opening the door to recursive self-improvement.",
+   "He pushes back on the AI industry's lazy fatalism about a 'handover' of society to ASI, arguing the next year matters for building a future that increases human agency instead."
+  ],
+  "q": "If raw intelligence is no longer the bottleneck, which skills am I building that lose value in 3 years, and which ones compound?",
+  "score": 9,
+  "featured": true,
+  "added": "2026-12-18",
+  "id": "ebeed362",
+  "cat": "Tech",
+  "hero": true
+ },
+ {
+  "source": "Newsletter",
+  "title": "Nihar Malaviya: Things You Should Know Before Publishing a Book",
+  "author": "How I Write (David Perell)",
+  "url": "https://howiwrite.substack.com/p/nihar-malaviya-things-you-should",
+  "minutes": 45,
+  "tags": [
+   "writing",
+   "publishing",
+   "storytelling"
+  ],
+  "ideas": [
+   "Penguin Random House runs over 300 independent imprints; as CEO he has never picked a single book, because thousands of editors each buy what they personally believe in.",
+   "Week-one bestseller anxiety is outdated: Barnes & Noble decentralized promotions to individual stores, so books now live longer and break out through word of mouth rather than a six-day launch window.",
+   "Print, ebooks and audiobooks coexist rather than cannibalize each other, and while literary agents remain the main door in, they are no longer the only way to get discovered."
+  ],
+  "q": "Where am I chasing a week-one spike instead of building something that spreads by word of mouth over years?",
+  "score": 8,
+  "added": "2026-12-18",
+  "id": "66a56a42",
+  "cat": "Stories",
+  "hero": false
+ },
+ {
+  "source": "Newsletter",
+  "title": "Office Hours: Emotion & Event",
+  "author": "George Saunders (Story Club)",
+  "url": "https://georgesaunders.substack.com/p/office-hours-7fe",
+  "minutes": 9,
+  "tags": [
+   "writing",
+   "storytelling",
+   "craft"
+  ],
+  "ideas": [
+   "Stories aren't emotion vs. event: they are the craft of choosing the specific event that carries the story to a sharper emotional place, instead of dropping in random plot twists or 'special effects'.",
+   "When a draft starts working, a small section gets emotionally sharp and tells you what it's 'for', so the next event grows out of character rather than cleverness.",
+   "Walking through his own story 'Sticks', he shows how two early lines particularize the father out of stick-figure land, turning a weird yard pole into a riff on anxiety, frugality and loss."
+  ],
+  "q": "In our scripts and films, are we adding plot twists to fix a flat scene when the real gap is making the character more specific?",
+  "score": 8,
+  "added": "2026-12-18",
+  "id": "31f8e9ec",
+  "cat": "Stories",
+  "hero": false
+ },
+ {
+  "source": "Newsletter",
+  "title": "speedrun wrapped 2026",
+  "author": "a16z speedrun (Andrew Chen)",
+  "url": "https://speedrun.substack.com/p/speedrun-wrapped-2026",
+  "minutes": 7,
+  "tags": [
+   "startups",
+   "ai",
+   "founders"
+  ],
+  "ideas": [
+   "Over 60,000 teams applied across SR007 and SR008, with solo builders and creators shipping software for their own audiences alongside technical founders.",
+   "Standout 2026 creative and AI rounds include FLORA ($42M Series A, used by Pentagram and Lionsgate), Runware ($50M Series A plus 1,200-GPU shipping-container pods), and Sekai (30M+ daily mini-app plays).",
+   "Jon Lai flags the most dangerous revenue in AI right now: a big enterprise paying you out of its R&D budget instead of real operating spend."
+  ],
+  "q": "Are any of our AI studio clients paying us out of a one-off R&D budget instead of a repeatable marketing budget?",
+  "score": 7,
+  "added": "2026-12-18",
+  "id": "3bdc6ed4",
+  "cat": "Newsletters",
+  "hero": false
+ },
+ {
+  "source": "Newsletter",
+  "title": "New Planes Won't Fix Air India",
+  "author": "The Core (Anjuli Bhargava)",
+  "url": "https://www.thecoredaily.in/p/new-planes-won-t-fix-air-india",
+  "minutes": 10,
+  "tags": [
+   "india",
+   "aviation",
+   "leadership"
+  ],
+  "ideas": [
+   "Air India's first Airbus A350-1000 made headlines, but new CEO Tewolde Gebremariam (who took over in October 2026) effectively has to rebuild operations from scratch after heavy losses and profligate spending.",
+   "The previous management focused on visible external wins like aircraft orders and rebranding while neglecting internal integration, leaving Air India a mishmash of four merged entities with no shared culture and trailing IndiGo internationally.",
+   "The Tatas repeatedly put trusted group aides without airline experience into key roles, and are only now starting to bring in seasoned aviation operators."
+  ],
+  "q": "Where in my businesses am I polishing the visible brand while an internal operational mess goes unfixed?",
+  "score": 7,
+  "added": "2026-12-18",
+  "id": "698852a2",
   "cat": "Newsletters",
   "hero": false
  }
